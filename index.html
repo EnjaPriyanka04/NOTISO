@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Notice Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== COVER PAGE ===== -->
+<div id="coverPage">
+    <button class="enter-btn" onclick="enterSite()">Enter Website</button>
+</div>
+
+<!-- ===== MAIN WEBSITE ===== -->
+<div id="mainContent">
+
+    <div id="roleSelect">
+        <button class="login-btn" onclick="showStudentLogin()">Student Login</button>
+        <button class="login-btn" onclick="showAdminLogin()">Admin Login</button>
+    </div>
+
+    <div id="studentLogin">
+        <h2>Student Login</h2>
+        <input type="text" placeholder="Student Name">
+        <button class="login-btn" onclick="studentLogin()">Login</button>
+        <button class="back-btn" onclick="back()">Back</button>
+    </div>
+
+    <div id="adminLogin">
+        <h2>Admin Login</h2>
+        <input type="text" id="adminUser" placeholder="Username">
+        <input type="password" id="adminPass" placeholder="Password">
+        <button class="login-btn" onclick="adminLogin()">Login</button>
+        <button class="back-btn" onclick="back()">Back</button>
+    </div>
+
+    <div id="adminPanel">
+        <h2>🔐 Admin Panel</h2>
+
+        <input id="title" placeholder="Notice Title">
+        <textarea id="message" placeholder="Notice Message"></textarea>
+
+        <select id="type">
+            <option value="normal">Normal</option>
+            <option value="urgent">Urgent</option>
+        </select>
+
+        <button class="login-btn" onclick="addNotice()">Add Notice</button>
+        <button class="back-btn" onclick="logout()">Logout</button>
+
+        <div id="adminNotices"></div>
+    </div>
+
+    <div id="studentPanel">
+        <h2>Notices</h2>
+        <div id="studentNotices"></div>
+        <button class="back-btn" onclick="logout()">Back</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

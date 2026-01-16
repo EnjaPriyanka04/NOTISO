@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 class="title">🔐 Admin Panel</h1>
+
+<div id="login">
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+</div>
+
+<div id="adminPanel" style="display:none;">
+    <input id="title" placeholder="Notice Title">
+    <textarea id="message" placeholder="Notice Message"></textarea>
+
+    <select id="type">
+        <option value="normal">Normal</option>
+        <option value="urgent">Urgent</option>
+    </select>
+
+    <button onclick="addNotice()">Add Notice</button>
+    <button onclick="logout()">Logout</button>
+
+    <div id="notices"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
